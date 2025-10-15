@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+*,
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  background-color: hsl(202, 81%, 94%);
+}
+
+@theme {
+  --color-slate100: hsl(202, 86%, 94%);
+  --color-slate900: hsl(202, 55%, 16%);
+  --color-slate500: hsl(200, 26%, 54%);
+  --color-slate700: hsl(200, 24%, 40%);
+  --color-slate300: hsl(203, 41%, 72%);
+  --color-myLime: hsl(61, 70%, 52%);
+}
