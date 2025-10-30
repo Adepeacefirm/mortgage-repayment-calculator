@@ -43,8 +43,8 @@ const Home = () => {
     setAmount("");
     setYears("");
     setRate("");
-    setMonthlyPayment("");
-    setTotalPayment("");
+    setMonthlyPayment(0);
+    setTotalPayment(0);
   };
 
   const calculateRepayment = () => {
